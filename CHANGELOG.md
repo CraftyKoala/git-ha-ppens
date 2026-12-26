@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.7.2] - 2026-12-26
+
+### Added
+- Signed GitHub push webhooks. Copy the full payload URL during setup or from General options.
+- A Remote polling switch for event-driven sync. Local Git sensors and file-watcher pushes remain available.
+
+### Changed
+- Organize setup and General options into sections for local Git, the remote, webhooks, polling, validation, and maintenance.
+- Roll back incoming changes by default when enabled Home Assistant configuration validation cannot run. A configurable fallback allows remote merges to proceed when the checker is unavailable. Reported configuration errors still trigger rollback.
+
+### Fixed
+- Suggest Home Assistant’s active configuration directory during setup, including local Core installations outside `/config`.
+- Preserve saved values in the new form sections and keep separate repositories eligible to sync when the Home Assistant checker does not apply.
+
 ## [1.7.1] - 2026-12-07
 
 ### Added
@@ -325,7 +339,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Default `.gitignore` entries for common HA files
 - Automated release workflow for HACS
 
-[Unreleased]: https://github.com/manuveli/git-ha-ppens/compare/v1.7.1...HEAD
+[Unreleased]: https://github.com/CraftyKoala/git-ha-ppens/compare/v1.7.2...HEAD
+[1.7.2]: https://github.com/CraftyKoala/git-ha-ppens/compare/e931b73...v1.7.2
 [1.7.1]: https://github.com/manuveli/git-ha-ppens/compare/v1.7.0...v1.7.1
 [1.7.0]: https://github.com/manuveli/git-ha-ppens/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/manuveli/git-ha-ppens/compare/v1.5.3...v1.6.0
